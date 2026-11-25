@@ -16,7 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ALVOS = [
-    {"nome": "VeciYa", "url": "https://veciya.cl/planes", "texto": "Planes"},
+    {"nome": "VeciYa", "url": "https://veciya.cl/comercio/zona", "texto": "Soy un comercio de la zona"},
 ]
 LEMBRETE = timedelta(minutes=60)
 MANTER_VIVO = timedelta(days=7)  # grava o arquivo ao menos 1x/semana para o GitHub não pausar o agendamento
